@@ -1,4 +1,3 @@
-If you don't have GCC compiler already installed you can just run the already built file 'sysinfo.exe' under build/, if an issue persisted then make sure to install the compiler.
 
 to compile:
 ```
